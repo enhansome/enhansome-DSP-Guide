@@ -117,7 +117,7 @@
                 "id": 34405381,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T04:51:31Z",
+                "last_commit": "2026-11-28T19:19:53Z",
                 "open_issues": 517,
                 "owner": "alicevision",
                 "repo": "Meshroom",
@@ -212,7 +212,7 @@
                 "open_issues": 1176,
                 "owner": "BVLC",
                 "repo": "caffe",
-                "stars": 34548,
+                "stars": 34547,
                 "topics": [
                   "deep-learning",
                   "machine-learning",
@@ -313,7 +313,7 @@
                 "open_issues": 521,
                 "owner": "yahoo",
                 "repo": "CMAK",
-                "stars": 11911,
+                "stars": 11910,
                 "topics": [
                   "big-data",
                   "cluster-management",
@@ -357,10 +357,10 @@
                 "language": "Python",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-11-25T17:01:08Z",
-                "open_issues": 1848,
+                "open_issues": 1851,
                 "owner": "numba",
                 "repo": "numba",
-                "stars": 11227,
+                "stars": 11228,
                 "topics": [
                   "compiler",
                   "cuda",
@@ -429,7 +429,7 @@
                 "open_issues": 0,
                 "owner": "NVIDIA",
                 "repo": "nvidia-docker",
-                "stars": 17639,
+                "stars": 17638,
                 "topics": [
                   "cuda",
                   "docker",
@@ -452,10 +452,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-25T02:16:17Z",
-                "open_issues": 832,
+                "open_issues": 833,
                 "owner": "NVIDIA",
                 "repo": "cutlass",
-                "stars": 10782,
+                "stars": 10784,
                 "topics": [
                   "cpp",
                   "cuda",
@@ -540,10 +540,10 @@
                 "language": "Python",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-11-25T17:01:08Z",
-                "open_issues": 1848,
+                "open_issues": 1851,
                 "owner": "numba",
                 "repo": "numba",
-                "stars": 11227,
+                "stars": 11228,
                 "topics": [
                   "compiler",
                   "cuda",
@@ -824,7 +824,7 @@
             "open_issues": 0,
             "owner": "NVIDIA",
             "repo": "nvidia-docker",
-            "stars": 17639,
+            "stars": 17638,
             "topics": [
               "cuda",
               "docker",
@@ -961,7 +961,7 @@
                 "open_issues": 250,
                 "owner": "isocpp",
                 "repo": "CppCoreGuidelines",
-                "stars": 45502,
+                "stars": 45505,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:33:41.020Z"
@@ -986,10 +986,10 @@
                 "language": "CMake",
                 "license": "MIT",
                 "last_commit": "2026-11-27T23:47:11Z",
-                "open_issues": 1065,
+                "open_issues": 1064,
                 "owner": "microsoft",
                 "repo": "vcpkg",
-                "stars": 27654,
+                "stars": 27655,
                 "topics": [
                   "c",
                   "cmake",
@@ -1021,7 +1021,7 @@
                 "open_issues": 349,
                 "owner": "mono",
                 "repo": "CppSharp",
-                "stars": 3410,
+                "stars": 3411,
                 "topics": [
                   "bindings",
                   "bridge",
@@ -1126,11 +1126,11 @@
                 "id": 26038648,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T09:22:00Z",
-                "open_issues": 56,
+                "last_commit": "2026-11-28T16:34:28Z",
+                "open_issues": 57,
                 "owner": "gabime",
                 "repo": "spdlog",
-                "stars": 29841,
+                "stars": 29847,
                 "topics": [
                   "cpp",
                   "cpp11",
@@ -1151,7 +1151,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:47:41.523Z",
+    "last_updated": "2026-11-29T10:54:33.140Z",
     "original_repository_info": {
       "archived": false,
       "description": "Digital Signal Processing(DSP) Guide",
